@@ -1,24 +1,19 @@
 {
-  "exchangeRate": 1321.29,
+  "exchangeRate": 1325.89,
   "stocks": {
-    "006400": {
-      "price": 473000.0,
-      "divPerShare": 1000.0,
+    "AAPL": {
+      "price": 341.43,
+      "divPerShare": 3.09,
       "months": [
-        4
+        2,
+        5,
+        8,
+        11
       ],
-      "currency": "KRW"
-    },
-    "006400.KS": {
-      "price": 473000.0,
-      "divPerShare": 1000.0,
-      "months": [
-        4
-      ],
-      "currency": "KRW"
+      "currency": "USD"
     },
     "034020": {
-      "price": 49950.0,
+      "price": 47750.0,
       "divPerShare": 0.0,
       "months": [
         4
@@ -26,15 +21,97 @@
       "currency": "KRW"
     },
     "034020.KS": {
-      "price": 49950.0,
+      "price": 47750.0,
       "divPerShare": 0.0,
       "months": [
         4
       ],
       "currency": "KRW"
     },
+    "005387": {
+      "price": 146600.0,
+      "divPerShare": 11500.0,
+      "months": [
+        4,
+        5,
+        8,
+        11
+      ],
+      "currency": "KRW"
+    },
+    "005387.KS": {
+      "price": 146600.0,
+      "divPerShare": 11500.0,
+      "months": [
+        4,
+        5,
+        8,
+        11
+      ],
+      "currency": "KRW"
+    },
+    "006400": {
+      "price": 453500.0,
+      "divPerShare": 1000.0,
+      "months": [
+        4
+      ],
+      "currency": "KRW"
+    },
+    "006400.KS": {
+      "price": 453500.0,
+      "divPerShare": 1000.0,
+      "months": [
+        4
+      ],
+      "currency": "KRW"
+    },
+    "005930": {
+      "price": 175900.0,
+      "divPerShare": 1444.0,
+      "months": [
+        5,
+        8,
+        11,
+        4
+      ],
+      "currency": "KRW"
+    },
+    "005930.KS": {
+      "price": 175900.0,
+      "divPerShare": 1444.0,
+      "months": [
+        5,
+        8,
+        11,
+        4
+      ],
+      "currency": "KRW"
+    },
+    "000660": {
+      "price": 1165000.0,
+      "divPerShare": 1200.0,
+      "months": [
+        5,
+        8,
+        11,
+        4
+      ],
+      "currency": "KRW"
+    },
+    "000660.KS": {
+      "price": 1165000.0,
+      "divPerShare": 1200.0,
+      "months": [
+        5,
+        8,
+        11,
+        4
+      ],
+      "currency": "KRW"
+    },
     "GPIX": {
-      "price": 52.42,
+      "price": 50.99,
       "divPerShare": 4.603,
       "months": [
         1,
@@ -52,9 +129,9 @@
       ],
       "currency": "USD"
     },
-    "005930": {
-      "price": 186900.0,
-      "divPerShare": 1444.0,
+    "005935": {
+      "price": 147800.0,
+      "divPerShare": 1445.0,
       "months": [
         5,
         8,
@@ -63,52 +140,19 @@
       ],
       "currency": "KRW"
     },
-    "005930.KS": {
-      "price": 186900.0,
-      "divPerShare": 1444.0,
+    "005935.KS": {
+      "price": 147800.0,
+      "divPerShare": 1445.0,
       "months": [
         5,
         8,
         11,
         4
-      ],
-      "currency": "KRW"
-    },
-    "AAPL": {
-      "price": 352.27,
-      "divPerShare": 3.09,
-      "months": [
-        2,
-        5,
-        8,
-        11
-      ],
-      "currency": "USD"
-    },
-    "005387": {
-      "price": 150700.0,
-      "divPerShare": 11500.0,
-      "months": [
-        4,
-        5,
-        8,
-        11
-      ],
-      "currency": "KRW"
-    },
-    "005387.KS": {
-      "price": 150700.0,
-      "divPerShare": 11500.0,
-      "months": [
-        4,
-        5,
-        8,
-        11
       ],
       "currency": "KRW"
     },
     "JEPQ": {
-      "price": 53.7,
+      "price": 52.21,
       "divPerShare": 7.037,
       "months": [
         2,
@@ -126,7 +170,7 @@
       "currency": "USD"
     },
     "472150": {
-      "price": 14710.0,
+      "price": 13840.0,
       "divPerShare": 1040.0,
       "months": [
         1,
@@ -145,7 +189,7 @@
       "currency": "KRW"
     },
     "472150.KS": {
-      "price": 14710.0,
+      "price": 13840.0,
       "divPerShare": 1040.0,
       "months": [
         1,
@@ -160,50 +204,6 @@
         10,
         11,
         12
-      ],
-      "currency": "KRW"
-    },
-    "000660": {
-      "price": 1268000.0,
-      "divPerShare": 1200.0,
-      "months": [
-        5,
-        8,
-        11,
-        4
-      ],
-      "currency": "KRW"
-    },
-    "000660.KS": {
-      "price": 1268000.0,
-      "divPerShare": 1200.0,
-      "months": [
-        5,
-        8,
-        11,
-        4
-      ],
-      "currency": "KRW"
-    },
-    "005935": {
-      "price": 158700.0,
-      "divPerShare": 1445.0,
-      "months": [
-        5,
-        8,
-        11,
-        4
-      ],
-      "currency": "KRW"
-    },
-    "005935.KS": {
-      "price": 158700.0,
-      "divPerShare": 1445.0,
-      "months": [
-        5,
-        8,
-        11,
-        4
       ],
       "currency": "KRW"
     }
